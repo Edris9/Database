@@ -1,0 +1,39 @@
+Kort text om säkerhet:
+
+Varför säker åtkomst till databaser är viktigt:
+* för att vem som helst kan komma åt db och ändra vad hen vill , data är hjärtat av en affär och utan data eller fel data äffaren kollapsar
+
+
+--------------------------------------------------------
+
+Authentication vs Authorization – de är olika:
+
+Authentication = Vem är du? (inloggning, lösenord)
+Authorization = Vad får du göra? (läsa, skriva, radera)
+
+
+--------------------------------------------------------
+
+
+Hur man skyddar känslig data
+
+Några centrala metoder:
+
+Kryptering
+Kryptera både lagrad data (at rest) och data som överförs (in transit) så att den blir värdelös för obehöriga.
+
+Starka lösenord och MFA
+Långa, komplexa lösenord och gärna tvåfaktorsautentisering minskar risken att konton blir kapade.
+
+Begränsad åtkomst
+Använd principen "least privilege" – ge användare och system endast de rättigheter de absolut behöver.
+
+Skydda hemligheter i kod
+Förvara inte lösenord, nycklar eller connection strings direkt i koden.
+Använd t.ex. environment variables, secrets manager eller konfigurationsfiler som är skyddade.
+
+Loggning och övervakning
+Genom att logga åtkomst och förändringar kan man upptäcka misstänkt aktivitet tidigt.
+
+Regelbundna säkerhetskopior
+Om något händer ska databasen snabbt kunna återställas.
